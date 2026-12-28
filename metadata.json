@@ -1,0 +1,6 @@
+{
+  "name": "درب المقاومة",
+  "description": "لعبة مغامرة وقتال ثلاثية الأبعاد باللمس في حي مغربي قديم قبل الاستقلال",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
